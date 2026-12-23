@@ -1,0 +1,14 @@
+## git commands
+
+git init
+git branch
+git status
+git add <yourfilename>
+git commit -m "comminting"
+git branch
+git push -u origin <branch_name>
+
+## fetch all the latest changes
+git fetch && git branch -r
+
+https://git-scm.com/cheat-sheet
