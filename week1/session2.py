@@ -1,0 +1,5 @@
+print("Hello, World!")
+print("Welcome to the second session!")
+print("Let's dive into some Python exercises.")
+print("Happy coding!") 
+print("Keep learning and experimenting!")
